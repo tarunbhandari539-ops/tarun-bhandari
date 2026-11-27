@@ -1,0 +1,12 @@
+{
+  "name": "AI RoadCare",
+  "description": "Voice-first AI road hazard reporting platform connecting citizen pothole and road damage reports with hospital ambulance access monitoring.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
